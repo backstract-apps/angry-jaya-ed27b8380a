@@ -1,0 +1,13 @@
+apiVersion: v1
+kind: Service
+metadata:
+  name: angry-jaya-ed27b8380a-srv
+  namespace: apps-dev
+spec:
+  selector:
+    app: angry-jaya-ed27b8380a
+  ports:
+    - protocol: TCP
+      port: 80
+      targetPort: 7070
+  type: ClusterIP
